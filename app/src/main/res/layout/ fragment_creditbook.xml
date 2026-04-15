@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+        <TextView
+            android:id="@+id/header_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="CREDITBOOK"
+            android:textSize="16sp"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold" />
+    </LinearLayout>
+    <ImageView
+        android:id="@+id/illustration"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:scaleType="centerInside"
+        android:layout_margin="20dp" />
+    <TextView
+        android:id="@+id/description"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Here, you can register all the credits of your customers a
+        android:textSize="14sp"
+    android:textColor="@color/text_secondary"
+    android:gravity="center"
+    android:padding="16dp" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="16dp">
+        <Button
+            android:id="@+id/add_customer_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ADD CUSTOMER"
+            android:textColor="@color/white"
+            android:background="@color/primary"
+            android:textStyle="bold"
+            android:padding="16dp"
+            android:layout_marginBottom="12dp" />
+        <Button
+            android:id="@+id/add_supplier_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ADD SUPPLIER"
+            android:textColor="@color/white"
+            android:background="@color/success"
+            android:textStyle="bold"
+            android:padding="16dp" />
+    </LinearLayout>
+</LinearLayout>

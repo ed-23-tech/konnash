@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+    <LinearLayout
+        android:id="@+id/intro_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="26dp">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to Cashbook"
+            android:textSize="21sp"
+            android:textColor="@color/primary"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Track all your cash in and cash out transactions here
+            android:textSize="14sp"
+        android:textColor="@color/text_secondary"
+        android:gravity="center"
+        android:layout_marginBottom="32dp" />
+        <Button
+            android:id="@+id/continue_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CONTINUE"
+            android:textColor="@color/white"
+            android:background="@color/primary"
+            android:textStyle="bold"
+            android:padding="17dp" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/empty_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="gone">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp">
+            <TextView
+                android:id="@+id/header_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="CASHBOOK"
+                android:textSize="16sp"
+                android:textColor="@color/text_primary"
+                android:textStyle="bold" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="26dp">
+            <Button
+                android:id="@+id/cash_in_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CASH IN"
+                android:textColor="@color/white"
+                android:background="@color/success"
+                android:textStyle="bold"
+                android:padding="16dp"
+                android:layout_marginBottom="12dp" />
+            <Button
+                android:id="@+id/cash_out_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CASH OUT"
+                android:textColor="@color/white"
+                android:background="@color/error"
+                android:textStyle="bold"
+                android:padding="16dp" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

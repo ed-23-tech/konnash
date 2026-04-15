@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LANGUAGE"
+        android:textSize="14sp"
+        android:textColor="@color/primary"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
+    <RadioGroup
+        android:id="@+id/language_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="20dp">
+        <RadioButton
+            android:id="@+id/english_radio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="English"
+            android:textSize="14sp" />
+        <RadioButton
+            android:id="@+id/french_radio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Français"
+            android:textSize="14sp" />
+    </RadioGroup>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="HOUR FORMAT"
+        android:textSize="14sp"
+        android:textColor="@color/primary"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
+    <RadioGroup
+        android:id="@+id/hour_format_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="20dp">
+        <RadioButton
+            android:id="@+id/format_24h_radio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="24h Format"
+            android:textSize="14sp" />
+        <RadioButton
+            android:id="@+id/format_12h_radio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="12h Format"
+            android:textSize="14sp" />
+    </RadioGroup>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="20dp">
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="APP LOCK"
+            android:textSize="14sp"
+            android:textColor="@color/primary"
+            android:textStyle="bold" />
+        <Switch
+            android:id="@+id/app_lock_switch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+    <Button
+        android:id="@+id/save_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SAVE"
+        android:textColor="@color/white"
+        android:background="@color/primary"
+        android:textStyle="bold"
+        android:padding="16dp" />
+</LinearLayout>
